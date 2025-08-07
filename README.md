@@ -1,0 +1,3 @@
+ - In this project we create a 2D matrix then using additional funcitons we calculate a determinant ad if possible we reverse the matrix
+ - There are many options of printing the result
+ - There are multiple side functions eg. calculatinf the complementary matrix
